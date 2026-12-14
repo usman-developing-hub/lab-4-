@@ -1,0 +1,5 @@
+Lab,Topic,Script,Generated_Artifacts,Status
+Lab 01,SQLite Ledgers and Conflicting Copies,Lab_01_SQLite_Ledgers/solution.py,"week01_ledger.sqlite, week01_ledger.csv, alternate.sqlite, alternate.csv",PASS
+Lab 02,"Transactions, Blocks, and Integrity Validation",Lab_02_Transactions_and_Blocks/solution.py,"lab02_results.csv, output_transcript.txt",PASS
+Lab 03,SHA-256 and Four-Leaf Merkle Trees,Lab_03_SHA256_and_Merkle_Trees/solution.py,"hash_sample.txt, lab03_merkle_summary.csv, output_transcript.txt",PASS
+Lab 04,Four-Peer UDP Broadcast on Linux Loopback,Lab_04_Four_Peer_UDP_Broadcast/solution.py,"lab04_nodes_summary.csv, output_transcript.txt",PASS
